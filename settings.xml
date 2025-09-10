@@ -1,0 +1,17 @@
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 https://maven.apache.org/xsd/settings-1.0.0.xsd">
+	<servers>
+		<server>
+			<!-- MuleSoft repository for artifacts related to Mule runtime EE -->
+			<id>releases-ee</id>
+			<username>muletraining.nexus</username>
+			<password>eApHMgTm</password>
+		</server>
+		<server>
+			<id>anypoint-exchange-v3-student-deployment</id>
+			<username>~~~Client~~~</username>
+			<password>82e1b293c5bb4946b67f045e10eef315~?~50C1Fb6b8ABa4c3aB9bFE1D08Cbd339f</password>
+		</server>
+	</servers>
+</settings>
